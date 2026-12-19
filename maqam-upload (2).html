@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقام — دليل المقامات العربية: السلّم والأجناس والسمع | Eng Amer Karim · AK125</title>
+<meta name="description" content="دليل تفاعلي للمقامات العربية: اختر المقام ودرجة الأساس، شوف السلّم بالسنت والهرتز، اسمع الدرجات بصوت حقيقي، واعرف الأجناس اللي بُني عليها كل مقام.">
+<meta name="author" content="Eng Amer Karim">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Eng Amer Karim","identifier":"AK125","url":"https://eng-amer-karim.vercel.app/","sameAs":["https://github.com/amerkarimhm","https://www.youtube.com/@Elfolazy","https://www.instagram.com/amer_karim181","https://cv-amer.vercel.app/"]}
+</script>
+<style>
+  :root{
+    --bg:#0e0b14; --bg2:#151020; --card:#1a1426; --card2:#221a31;
+    --line:rgba(230,180,92,.16); --line2:rgba(255,255,255,.08);
+    --gold:#e6b45c; --gold2:#f3d493; --plum:#8e6cc9; --mint:#5fd6b4;
+    --txt:#f3eee7; --dim:#b3a7bd;
+    --r:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 520px at 80% -10%, rgba(142,108,201,.20), transparent 65%),
+      radial-gradient(900px 500px at 10% 8%, rgba(230,180,92,.12), transparent 60%),
+      var(--bg);
+    color:var(--txt);
+    font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",system-ui,-apple-system,sans-serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--gold2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+  header.site{
+    position:sticky;top:0;z-index:40;
+    backdrop-filter:blur(14px);
+    background:linear-gradient(180deg,rgba(14,11,20,.94),rgba(14,11,20,.72));
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:14px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;white-space:nowrap}
+  .ak{
+    width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(145deg,var(--gold),#b07f2f);
+    color:#1a1206;font-weight:900;font-size:14px;letter-spacing:.5px;
+    box-shadow:0 6px 18px rgba(230,180,92,.28);
+  }
+  .brand .nm{font-size:15px}
+  .brand .id{font-size:12px;color:var(--gold2);opacity:.9;font-weight:600}
+  nav.main{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+  nav.main a{
+    color:var(--dim);font-size:14px;padding:8px 12px;border-radius:11px;border:1px solid transparent;
+  }
+  nav.main a:hover{color:var(--txt);background:rgba(255,255,255,.05);text-decoration:none}
+  .snd{
+    display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim);
+    background:rgba(255,255,255,.04);border:1px solid var(--line2);
+    padding:7px 12px;border-radius:12px;cursor:pointer;font-family:inherit;
+  }
+  .snd[aria-pressed="true"]{color:var(--mint);border-color:rgba(95,214,180,.4);background:rgba(95,214,180,.10)}
+  .dot{width:8px;height:8px;border-radius:50%;background:#6d6478}
+  .snd[aria-pressed="true"] .dot{background:var(--mint);box-shadow:0 0 10px var(--mint)}
+
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center;padding:44px 0 40px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--gold2);
+    border:1px solid var(--line);background:rgba(230,180,92,.07);padding:5px 12px;border-radius:999px}
+  h1{font-size:clamp(30px,5vw,50px);line-height:1.25;margin:14px 0 10px;letter-spacing:-.5px}
+  h1 span{color:var(--gold)}
+  .lead{color:var(--dim);font-size:16.5px;max-width:52ch;margin:0 0 18px}
+  .stats{display:flex;gap:10px;flex-wrap:wrap}
+  .stat{background:rgba(255,255,255,.03);border:1px solid var(--line2);border-radius:14px;padding:9px 14px;min-width:96px}
+  .stat b{display:block;font-size:19px;color:var(--gold2);font-variant-numeric:tabular-nums}
+  .stat span{font-size:12px;color:var(--dim)}
+
+  .scene{
+    position:relative;height:330px;border-radius:26px;overflow:hidden;
+    background:radial-gradient(120% 90% at 50% 0%, #2a1f3c, #120d1c 70%);
+    border:1px solid var(--line2);
+  }
+  .glow{position:absolute;inset:auto -20% -40% -20%;height:60%;
+    background:radial-gradient(50% 100% at 50% 100%, rgba(230,180,92,.35), transparent 70%);filter:blur(8px)}
+  .oud{position:absolute;inset:0;display:grid;place-items:center}
+  .oud svg{width:min(300px,80%);height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+  .string{transform-origin:center}
+  .playing .string{animation:vb .18s linear infinite alternate}
+  .playing .string:nth-child(2){animation-duration:.15s}
+  .playing .string:nth-child(3){animation-duration:.21s}
+  .playing .string:nth-child(4){animation-duration:.17s}
+  .playing .string:nth-child(5){animation-duration:.23s}
+  .playing .string:nth-child(6){animation-duration:.19s}
+  @keyframes vb{from{transform:translateX(-1.6px)}to{transform:translateX(1.6px)}}
+  .scene-cap{position:absolute;bottom:12px;inset-inline-start:14px;font-size:12.5px;color:#cfc3dd;
+    background:rgba(10,8,16,.66);border:1px solid var(--line2);padding:6px 11px;border-radius:10px}
+  .ripple{position:absolute;left:50%;top:52%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
+    border:1px solid rgba(230,180,92,.5);opacity:0;pointer-events:none}
+  .playing .ripple{animation:rp 1.5s ease-out infinite}
+  @keyframes rp{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(9)}}
+
+  section{padding:46px 0;border-bottom:1px solid var(--line2);scroll-margin-top:78px}
+  .sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+  h2{font-size:clamp(22px,3.2vw,30px);margin:0;letter-spacing:-.3px}
+  .sec-h p{margin:0;color:var(--dim);font-size:14px;max-width:46ch}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;direction:ltr;unicode-bidi:isolate}
+
+  .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}
+  .chip{
+    cursor:pointer;font-family:inherit;text-align:center;font-size:15px;font-weight:600;
+    background:var(--card);color:var(--txt);border:1px solid var(--line2);
+    padding:13px 8px;border-radius:14px;transition:.16s;
+  }
+  .chip small{display:block;font-size:11px;font-weight:500;color:var(--dim);margin-top:3px}
+  .chip:hover{border-color:rgba(230,180,92,.45);transform:translateY(-1px)}
+  .chip[aria-pressed="true"]{
+    background:linear-gradient(160deg,rgba(230,180,92,.22),rgba(142,108,201,.18));
+    border-color:var(--gold);box-shadow:0 8px 22px rgba(230,180,92,.16);
+  }
+  .chip[aria-pressed="true"] small{color:var(--gold2)}
+
+  .panel{background:var(--card);border:1px solid var(--line2);border-radius:var(--r);padding:20px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field label{font-size:13px;color:var(--dim)}
+  select{
+    font-family:inherit;font-size:15px;color:var(--txt);background:var(--card2);
+    border:1px solid var(--line2);border-radius:12px;padding:11px 12px;width:100%;
+  }
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  button.act{
+    font-family:inherit;font-size:14.5px;font-weight:600;cursor:pointer;
+    padding:12px 18px;border-radius:13px;border:1px solid var(--line);
+    background:linear-gradient(160deg,rgba(230,180,92,.20),rgba(230,180,92,.07));color:var(--gold2);
+    transition:.15s;
+  }
+  button.act:hover{border-color:var(--gold);color:#fff}
+  button.act.ghost{background:rgba(255,255,255,.03);color:var(--txt);border-color:var(--line2)}
+  button.act:disabled{opacity:.45;cursor:not-allowed}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:16px}
+  .kv{background:var(--card2);border:1px solid var(--line2);border-radius:14px;padding:11px 13px}
+  .kv span{display:block;font-size:11.5px;color:var(--dim)}
+  .kv b{font-size:17px;color:var(--gold2);font-variant-numeric:tabular-nums}
+
+  .tablewrap{margin-top:18px;overflow-x:auto;border:1px solid var(--line2);border-radius:16px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:520px}
+  thead th{
+    text-align:right;font-size:12px;font-weight:600;color:var(--dim);
+    background:rgba(255,255,255,.035);padding:11px 13px;border-bottom:1px solid var(--line2);white-space:nowrap;
+  }
+  tbody td{padding:11px 13px;border-bottom:1px solid rgba(255,255,255,.05);font-variant-numeric:tabular-nums}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr{cursor:pointer;transition:background .14s}
+  tbody tr:hover{background:rgba(230,180,92,.07)}
+  tbody tr.on{background:rgba(230,180,92,.13)}
+  .deg{font-weight:600}
+  .hz{color:var(--mint);font-family:ui-monospace,Menlo,monospace;direction:ltr;unicode-bidi:isolate}
+  .step{color:var(--gold2)}
+  .tnum{font-family:ui-monospace,Menlo,monospace;direction:ltr;unicode-bidi:isolate;color:var(--dim)}
+
+  .jins{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);
+    border-radius:var(--r);padding:20px;margin-top:16px}
+  .jins h3{margin:0 0 8px;font-size:17px;color:var(--gold2)}
+  .jins p{margin:0;color:var(--dim);font-size:15px}
+  .scale-strip{display:flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+  .sd{flex:1 1 56px;min-width:56px;background:var(--card2);border:1px solid var(--line2);border-radius:11px;
+    padding:8px 6px;text-align:center;font-size:11.5px;color:var(--dim);cursor:pointer}
+  .sd b{display:block;font-size:13px;color:var(--txt);margin-bottom:2px}
+  .sd:hover{border-color:var(--gold)}
+  .sd.hot{border-color:var(--gold);background:rgba(230,180,92,.14)}
+
+  .about{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+  .about p{color:var(--dim);margin:0 0 10px}
+  .note{background:rgba(142,108,201,.10);border:1px solid rgba(142,108,201,.3);border-radius:16px;padding:16px}
+  .note b{color:#d9c7f7}
+  .note p{margin:6px 0 0;font-size:14px}
+
+  footer.site{padding:26px 0 34px}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;color:var(--dim);font-size:13.5px}
+  .foot .who{display:flex;align-items:center;gap:10px;color:var(--txt);font-weight:600}
+
+  @media (max-width:900px){
+    .hero-in{grid-template-columns:1fr;padding:30px 0 26px}
+    .scene{height:270px;order:-1}
+    .grid2,.about{grid-template-columns:1fr}
+    nav.main{display:none}
+    .bar{height:58px}
+  }
+  @media (max-width:560px){
+    .chips{grid-template-columns:repeat(3,1fr)}
+    .chip{font-size:13.5px;padding:11px 4px}
+    section{padding:34px 0}
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <div class="brand">
+      <div class="ak">AK</div>
+      <div>
+        <div class="nm">Eng Amer Karim</div>
+        <div class="id">AK125</div>
+      </div>
+    </div>
+    <nav class="main">
+      <a href="#tool">السلّم</a>
+      <a href="#maqamat">المقامات</a>
+      <a href="#ajnas">الأجناس</a>
+      <a href="#about">عن المشروع</a>
+    </nav>
+    <button class="snd" id="sndBtn" aria-pressed="false" type="button"><span class="dot"></span><span id="sndTxt">صوت: مقفول</span></button>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker">● دليل تفاعلي · سلّم · سنت · أجناس</span>
+      <h1>مقام<span>.</span> اسمع السلّم<br>وشوف كل درجة بالسنت</h1>
+      <p class="lead">اختار المقام ودرجة الأساس، والصفحة تحسب لك الدرجات الثمانية بالسنت والهرتز، وتقول لك الفاصل بين كل درجتين، وتشغّل السلّم بصوت حقيقي من المتصفح — صاعد ونازل — وتشرح الأجناس اللي المقام مبني عليها.</p>
+      <div class="stats">
+        <div class="stat"><b id="stMaqam">رست</b><span>المقام الحالي</span></div>
+        <div class="stat"><b id="stBase">دو</b><span>درجة الأساس</span></div>
+        <div class="stat"><b id="stOct">1200</b><span>سنت في الأوكتاف</span></div>
+      </div>
+    </div>
+    <div class="scene" id="scene">
+      <div class="glow"></div>
+      <div class="ripple"></div>
+      <div class="oud">
+        <svg viewBox="0 0 300 300" role="img" aria-label="رسم عود بأوتار">
+          <defs>
+            <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#c98f3f"/><stop offset="1" stop-color="#6b3f14"/>
+            </linearGradient>
+            <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8a5a26"/><stop offset="1" stop-color="#4a2c0f"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="150" cy="196" rx="92" ry="80" fill="url(#body)" opacity=".95"/>
+          <ellipse cx="150" cy="196" rx="66" ry="56" fill="#3a220c" opacity=".55"/>
+          <circle cx="150" cy="196" r="20" fill="#241407" opacity=".85"/>
+          <circle cx="150" cy="196" r="20" fill="none" stroke="#e6b45c" stroke-width="1.4" opacity=".6"/>
+          <rect x="138" y="52" width="24" height="96" rx="8" fill="url(#neck)"/>
+          <rect x="128" y="40" width="44" height="16" rx="6" fill="#2b1a08"/>
+          <g stroke="#f3d493" stroke-width="1.1" opacity=".9">
+            <line class="string" x1="132" y1="46" x2="120" y2="230"/>
+            <line class="string" x1="140" y1="46" x2="135" y2="240"/>
+            <line class="string" x1="150" y1="46" x2="150" y2="244"/>
+            <line class="string" x1="160" y1="46" x2="165" y2="240"/>
+            <line class="string" x1="168" y1="46" x2="180" y2="230"/>
+          </g>
+        </svg>
+      </div>
+      <div class="scene-cap" id="cap">مقام رست على دو — 8 درجات</div>
+    </div>
+  </div>
+</div>
+
+<main>
+<section id="maqamat">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>اختار المقام</h2>
+      <p>تسعة مقامات، كل واحد بسلّمه بالسنت. الضغط على أي مقام يحسب الجدول من جديد.</p>
+    </div>
+    <div class="chips" id="maqChips"></div>
+  </div>
+</section>
+
+<section id="tool">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>السلّم بالأرقام</h2>
+      <p>الفاصل محسوب بين كل درجة واللي قبلها. اضغط على أي صف تسمع الدرجة لوحدها.</p>
+    </div>
+    <div class="panel">
+      <div class="grid2">
+        <div class="field">
+          <label for="baseSel">درجة الأساس (نغمة البداية)</label>
+          <select id="baseSel"></select>
+        </div>
+        <div class="field">
+          <label for="octSel">الأوكتاف</label>
+          <select id="octSel">
+            <option value="3">منخفض (أوكتاف 3)</option>
+            <option value="4" selected>متوسط (أوكتاف 4)</option>
+            <option value="5">عالي (أوكتاف 5)</option>
+          </select>
+        </div>
+      </div>
+      <div class="btns">
+        <button class="act" id="upBtn" type="button">شغّل السلّم صاعد</button>
+        <button class="act ghost" id="downBtn" type="button">شغّل نازل</button>
+        <button class="act ghost" id="stopBtn" type="button">قف</button>
+      </div>
+      <div class="cards">
+        <div class="kv"><span>عدد الدرجات</span><b id="kDeg">8</b></div>
+        <div class="kv"><span>أساس (هرتز)</span><b id="kBase">261.6</b></div>
+        <div class="kv"><span>الجواب (هرتز)</span><b id="kTop">523.3</b></div>
+        <div class="kv"><span>أكبر فاصل</span><b id="kMax">200</b></div>
+        <div class="kv"><span>أصغر فاصل</span><b id="kMin">150</b></div>
+        <div class="kv"><span>مجموع الفواصل</span><b id="kSum">1200</b></div>
+      </div>
+      <div class="tablewrap">
+        <table id="tbl">
+          <thead>
+            <tr><th>الدرجة</th><th>السنت من الأساس</th><th>التردد (هرتز)</th><th>الفاصل عن السابقة</th><th>اسم الفاصل</th></tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ajnas">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2>الأجناس</h2>
+      <p>المقام مش سلّم بس: هو جنس أو أكتر متراكبين. دي بنية المقام المختار.</p>
+    </div>
+    <div class="jins">
+      <h3 id="jinsTitle">جنس رست</h3>
+      <p id="jinsText">—</p>
+      <div class="scale-strip" id="strip"></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-h"><h2>عن المشروع</h2><p>ليه الصفحة دي موجودة وبتشتغل إزاي.</p></div>
+    <div class="about">
+      <div>
+        <p>الموسيقى العربية بتتقاس بالسنت (cent)، والأوكتاف 1200 سنت. اللي بيفرق المقام عن التاني مش عدد الدرجات — كلهم تمانية — لكن مكان الفواصل: الفاصل اللي بيساوي 150 سنت (تلاتة أرباع التون) هو اللي بيدي السلّم طعمه العربي، وبيظهر في بياتي وصبا وسيكاه ورست.</p>
+        <p>الصفحة بتحسب كل درجة بمعادلة السنت المعروفة: التردد = تردد الأساس × 2^(السنت ÷ 1200). يعني لو الأساس دو 261.63 هرتز والدرجة على 350 سنت، ترددها يطلع 320.3 هرتز — والرقم ده بيتحسب لحظيًا في المتصفح، مش مكتوب بايد.</p>
+        <p>الصوت حقيقي: كل درجة بتتولّد من مذبذب (oscillator) في Web Audio، بموجة مثلثة ومغلّف صوت قصير يشبه النقر على وتر، ومش بيشتغل غير لما تضغط بنفسك. مفيش تسجيل صوتي ولا ملف خارجي.</p>
+        <div class="note">
+          <b>ملاحظة أمانة علمية</b>
+          <p>السلالم هنا مكتوبة بتقريب 24-TET الشائع في تدريس الموسيقى العربية (ربع التون = 50 سنت). في الأداء الحقيقي درجات زي السيكاه بتضبط بالسمع وبتختلف من مقام لمقام ومن مدرسة لمدرسة، فالأرقام دي نقطة بداية نظرية مش حكم نهائي على التنغيم.</p>
+        </div>
+      </div>
+      <div class="note">
+        <b>إيه اللي تقدر تعمله هنا</b>
+        <p>1. تختار مقام من التسعة وتشوف سلّمه كامل.<br>
+        2. تغيّر درجة الأساس وتشوف نفس المقام على نغمة تانية.<br>
+        3. تسمع السلّم صاعد أو نازل، أو درجة واحدة بالضغط على صفها.<br>
+        4. تقرا الفاصل بين كل درجتين بالسنت واسمه بالعربي.<br>
+        5. تشوف الأجناس اللي المقام مبني عليها.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div class="who"><div class="ak" style="width:30px;height:30px;border-radius:9px;font-size:11px">AK</div><span>Eng Amer Karim · AK125</span></div>
+    <div>مقام — دليل المقامات العربية · <span id="yr">2026</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var MAQAMAT = [
+    {key:"rast", name:"رست",   deg:[0,200,350,500,700,900,1050,1200], jins:"جنس رست على الأساس (200 ثم 150)، وجنس نهاوند على النوا (الخامسة)، والقفلة بترجع للأساس."},
+    {key:"bayati",name:"بياتي", deg:[0,150,300,500,700,850,1000,1200], jins:"جنس بياتي على الأساس (150 ثم 150)، وجنس نهاوند على النوا (الرابعة)."},
+    {key:"saba",  name:"صبا",   deg:[0,150,300,400,700,850,1000,1200], jins:"جنس صبا على الأساس (150 ثم 150 ثم 100)، وجنس حجاز على الحسيني (الرابعة)."},
+    {key:"hijaz", name:"حجاز",  deg:[0,100,400,500,700,850,1000,1200], jins:"جنس حجاز على الأساس (100 ثم 300)، وجنس نهاوند على النوا (الرابعة)."},
+    {key:"nahawand",name:"نهاوند",deg:[0,200,300,500,700,800,1000,1200], jins:"جنس نهاوند على الأساس (200 ثم 100)، وجنس حجاز على الخامسة."},
+    {key:"kurd",  name:"كرد",   deg:[0,100,300,500,700,800,1000,1200], jins:"جنس كرد على الأساس (100 ثم 200)، وجنس نهاوند على النوا (الرابعة)."},
+    {key:"ajam",  name:"عجم",   deg:[0,200,400,500,700,900,1100,1200], jins:"جنس عجم على الأساس (200 ثم 200)، وجنس عجم تاني على الخامسة — سلّم قريب من الماجور."},
+    {key:"sikah", name:"سيكاه", deg:[0,150,350,500,700,850,1050,1200], jins:"جنس سيكاه على الأساس (150 ثم 200)، وجنس رست على الرابعة."},
+    {key:"huzam", name:"هزام",  deg:[0,150,300,500,650,850,1000,1200], jins:"جنس هزام على الأساس (150 ثم 150)، وجنس حجاز على الرابعة — من ألوان السيكاه."}
+  ];
+
+  var BASES = [
+    {key:"du",  name:"دو",     hz:261.63},
+    {key:"re",  name:"ري",     hz:293.66},
+    {key:"mib", name:"مي بيمول",hz:311.13},
+    {key:"fa",  name:"فا",     hz:349.23},
+    {key:"sol", name:"صول",    hz:392.00},
+    {key:"la",  name:"لا",     hz:440.00},
+    {key:"sib", name:"سي بيمول",hz:466.16}
+  ];
+
+  var DEGNAMES = ["الأساس","الثانية","الثالثة","الرابعة","الخامسة","السادسة","السابعة","الجواب"];
+
+  var state = {maqam:"rast", base:"du", oct:4, playing:false};
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  function findMaqam(k){ for(var i=0;i<MAQAMAT.length;i++){ if(MAQAMAT[i].key===k) return MAQAMAT[i]; } return MAQAMAT[0]; }
+  function findBase(k){ for(var i=0;i<BASES.length;i++){ if(BASES[i].key===k) return BASES[i]; } return BASES[0]; }
+
+  function stepName(c){
+    if(c===100) return "ليمّا (نصف تون)";
+    if(c===150) return "ثلاثة أرباع تون";
+    if(c===200) return "طنين (تون كامل)";
+    if(c===250) return "تون وربع";
+    if(c===300) return "طنين ونصف";
+    if(c===350) return "تلاتة أرباع + طنين";
+    if(c===400) return "طنين كاملين";
+    return c + " سنت";
+  }
+
+  function compute(){
+    var m = findMaqam(state.maqam), b = findBase(state.base);
+    var baseHz = b.hz * Math.pow(2, state.oct - 4);
+    var rows = [], i, hz, step, prevHz;
+    for(i=0;i<m.deg.length;i++){
+      hz = baseHz * Math.pow(2, m.deg[i]/1200);
+      step = i===0 ? null : (m.deg[i] - m.deg[i-1]);
+      rows.push({i:i, name:DEGNAMES[i], cents:m.deg[i], hz:hz, step:step, stepName: step===null ? "—" : stepName(step)});
+    }
+    var steps = rows.slice(1).map(function(r){ return r.step; });
+    return {
+      maqam:m, base:b, baseHz:baseHz, rows:rows, steps:steps,
+      maxStep: Math.max.apply(null, steps),
+      minStep: Math.min.apply(null, steps),
+      sum: m.deg[m.deg.length-1] - m.deg[0]
+    };
+  }
+
+  function fmt1(x){ return (Math.round(x*10)/10).toFixed(1); }
+
+  function render(){
+    var d = compute();
+    $("stMaqam").textContent = d.maqam.name;
+    $("stBase").textContent = d.base.name;
+    $("stOct").textContent = "1200";
+    $("cap").textContent = "مقام " + d.maqam.name + " على " + d.base.name + " — 8 درجات";
+    $("kDeg").textContent = d.rows.length;
+    $("kBase").textContent = fmt1(d.baseHz);
+    $("kTop").textContent = fmt1(d.rows[d.rows.length-1].hz);
+    $("kMax").textContent = d.maxStep;
+    $("kMin").textContent = d.minStep;
+    $("kSum").textContent = d.sum;
+    $("jinsTitle").textContent = "جنس " + d.maqam.name + " — البنية";
+    $("jinsText").textContent = d.maqam.jins;
+
+    var tb = $("tbody");
+    tb.innerHTML = "";
+    d.rows.forEach(function(r){
+      var tr = document.createElement("tr");
+      tr.dataset.idx = r.i;
+      tr.innerHTML = '<td class="deg">' + r.name + '</td>' +
+        '<td class="tnum">' + r.cents + '</td>' +
+        '<td class="hz">' + fmt1(r.hz) + '</td>' +
+        '<td class="step tnum">' + (r.step===null ? "—" : r.step) + '</td>' +
+        '<td>' + r.stepName + '</td>';
+      tr.addEventListener("click", function(){ playOne(r.hz); highlight(r.i); });
+      tb.appendChild(tr);
+    });
+
+    var strip = $("strip");
+    strip.innerHTML = "";
+    d.rows.forEach(function(r){
+      var el = document.createElement("div");
+      el.className = "sd";
+      el.innerHTML = '<b>' + r.name + '</b>' + r.cents + ' سنت<br>' + fmt1(r.hz) + ' هرتز';
+      el.addEventListener("click", function(){ playOne(r.hz); highlight(r.i); });
+      strip.appendChild(el);
+    });
+
+    document.querySelectorAll("#maqChips .chip").forEach(function(c){
+      c.setAttribute("aria-pressed", c.dataset.key === state.maqam ? "true" : "false");
+    });
+  }
+
+  function highlight(i){
+    document.querySelectorAll("#tbody tr").forEach(function(tr){
+      tr.classList.toggle("on", Number(tr.dataset.idx) === i);
+    });
+    document.querySelectorAll("#strip .sd").forEach(function(el, idx){
+      el.classList.toggle("hot", idx === i);
+    });
+  }
+
+  // ---------- audio ----------
+  var ac = null, soundOn = false, timers = [];
+
+  function ctx(){
+    if(!ac){ var AC = window.AudioContext || window.webkitAudioContext; ac = new AC(); }
+    if(ac.state === "suspended"){ ac.resume(); }
+    return ac;
+  }
+
+  function playOne(hz, dur){
+    if(!soundOn) return;
+    var c = ctx(), t = c.currentTime, len = dur || 0.55;
+    var osc = c.createOscillator(), g = c.createGain(), g2 = c.createGain();
+    osc.type = "triangle";
+    osc.frequency.value = hz;
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.26, t + 0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+    g2.gain.value = 0.18;
+    osc.connect(g); g.connect(g2); g2.connect(c.destination);
+    osc.start(t); osc.stop(t + len + 0.03);
+  }
+
+  function setPlaying(on){
+    state.playing = on;
+    $("scene").classList.toggle("playing", on);
+    $("upBtn").disabled = on; $("downBtn").disabled = on;
+  }
+
+  function clearTimers(){ timers.forEach(function(t){ clearTimeout(t); }); timers = []; }
+
+  function playScale(dir){
+    if(!soundOn){ setSound(true); }
+    clearTimers();
+    var d = compute();
+    var rows = d.rows.slice();
+    if(dir === "down"){ rows = rows.slice().reverse(); }
+    setPlaying(true);
+    var gap = 430;
+    rows.forEach(function(r, idx){
+      timers.push(setTimeout(function(){
+        playOne(r.hz, 0.5);
+        highlight(r.i);
+        if(idx === rows.length - 1){
+          timers.push(setTimeout(function(){ setPlaying(false); highlight(-1); }, gap));
+        }
+      }, idx * gap));
+    });
+  }
+
+  function stopAll(){
+    clearTimers(); setPlaying(false); highlight(-1);
+    if(ac && ac.state === "running" && ac.suspend){ ac.suspend(); }
+  }
+
+  function setSound(on){
+    soundOn = on;
+    $("sndBtn").setAttribute("aria-pressed", on ? "true" : "false");
+    $("sndTxt").textContent = on ? "صوت: مفتوح" : "صوت: مقفول";
+    if(on){ ctx(); }
+  }
+
+  // ---------- wiring ----------
+  var chips = $("maqChips");
+  MAQAMAT.forEach(function(m){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.dataset.key = m.key;
+    b.setAttribute("aria-pressed", "false");
+    b.innerHTML = m.name + "<small>" + m.deg[1] + " سنت للثانية</small>";
+    b.addEventListener("click", function(){ state.maqam = m.key; render(); });
+    chips.appendChild(b);
+  });
+
+  var bs = $("baseSel");
+  BASES.forEach(function(x){
+    var o = document.createElement("option");
+    o.value = x.key; o.textContent = x.name + " (" + x.hz.toFixed(2) + " هرتز)";
+    bs.appendChild(o);
+  });
+  bs.value = state.base;
+  bs.addEventListener("change", function(){ state.base = bs.value; render(); });
+
+  $("octSel").addEventListener("change", function(e){ state.oct = Number(e.target.value); render(); });
+  $("upBtn").addEventListener("click", function(){ playScale("up"); });
+  $("downBtn").addEventListener("click", function(){ playScale("down"); });
+  $("stopBtn").addEventListener("click", function(){ stopAll(); });
+  $("sndBtn").addEventListener("click", function(){ setSound(!soundOn); });
+
+  $("yr").textContent = new Date().getFullYear();
+  render();
+
+  // verification hook
+  window.__maqam = {
+    set: function(maqamKey, baseKey, oct){
+      if(maqamKey) state.maqam = maqamKey;
+      if(baseKey){ state.base = baseKey; bs.value = baseKey; }
+      if(oct){ state.oct = Number(oct); $("octSel").value = String(oct); }
+      render();
+      return window.__maqam.state();
+    },
+    state: function(){
+      var d = compute();
+      return {
+        maqam: d.maqam.name, base: d.base.name, baseHz: Math.round(d.baseHz*100)/100,
+        cents: d.rows.map(function(r){ return r.cents; }),
+        hz: d.rows.map(function(r){ return Math.round(r.hz*100)/100; }),
+        steps: d.steps, max: d.maxStep, min: d.minStep, sum: d.sum
+      };
+    },
+    play: function(dir){ playScale(dir || "up"); },
+    stop: stopAll
+  };
+})();
+</script>
+</body>
+</html>
